@@ -1,0 +1,11 @@
+{
+  "name": "claude-md-optimizer",
+  "description": "Optimize bloated CLAUDE.md and AGENTS.md files by extracting content to docs/",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nico Acosta"
+  },
+  "homepage": "https://github.com/NicoAcosta/claude-md-optimizer",
+  "repository": "https://github.com/NicoAcosta/claude-md-optimizer",
+  "license": "MIT"
+}
